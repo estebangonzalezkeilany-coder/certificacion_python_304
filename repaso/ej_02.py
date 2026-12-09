@@ -1,3 +1,4 @@
+# keilani esteban gonzalez 
 entradas = ("12", "doce", "0", "101", "25", "8", "3.5", "1", "100")
 total_piezas = 0
 entradas_aceptadas = 0

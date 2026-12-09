@@ -1,3 +1,4 @@
+keilani esteban gonzalez
 texto=input("¿cuantos boletos necesitas?")
 try:
     cantidad=int(texto)

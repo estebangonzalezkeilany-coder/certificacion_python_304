@@ -1,4 +1,4 @@
-"""--AQUI COLOCAR EL NOMBRE COMPLETO DEL ALUMNO--"""
+"""--keilani esteban gonzalez--"""
 def celsius_a_fahrenheit(grados):
     return grados * 9 / 5 + 32
 

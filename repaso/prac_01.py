@@ -2,6 +2,6 @@
 """GENERANDO UNA EXCEPCION---AQUI COLOCA EL NOMBRE COMPLETO DEL ALUMNO--"""
 def convertir(texto):
     return int (texto)
-print(convertir(8))   
+print(convertir("ocho"))   
 
      

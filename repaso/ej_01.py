@@ -1,5 +1,5 @@
 #keilani esteban gonzalez
-"""GENERANDO UNA EXCEPCION---AQUI COLOCA EL NOMBRE COMPLETO DEL ALUMNO--"""
+"""GENERANDO UNA EXCEPCION---keilani esteban gonzalez--"""
 def convertir(texto):
     try:
         return int(texto)

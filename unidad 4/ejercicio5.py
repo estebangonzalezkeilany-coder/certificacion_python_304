@@ -1,3 +1,4 @@
+#keilani esteban gonzalez
 texto = input("numero entero:") 
 try:
     numero=int(texto)

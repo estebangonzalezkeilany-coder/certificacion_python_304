@@ -1,4 +1,4 @@
-"""--AQUI COLOCAR EL NOMBRE COMPLETO DEL ALUMNO--"""
+"""--keilani esteban gonzalez--"""
 from edades import validar_edad
 
 for edad in (0, 120, 121):

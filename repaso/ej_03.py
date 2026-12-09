@@ -1,4 +1,4 @@
-"""--AQUI COLOCAR EL NOMBRE COMPLETO DEL ALUMNO--"""
+"""--keilani esteabn gonzalez--"""
 def repartir(total, texto):
     try:
         return total / int(texto)

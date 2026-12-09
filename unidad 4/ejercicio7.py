@@ -1,3 +1,4 @@
+#keilani esteban gonzalez
 def costo_boleto(cantidad):
     if cantidad <= 0:
         raise ValueError("la cantidad debe ser positiva")

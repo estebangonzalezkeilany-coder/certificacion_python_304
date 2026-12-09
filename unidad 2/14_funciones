@@ -1,0 +1,6 @@
+#crear una funcion en python
+def saludar():#funcion sin parametros
+    print("hola,buenos dias")
+    #llamar o invocar a la funcion
+    saludar()
+    

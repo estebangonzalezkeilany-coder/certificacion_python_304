@@ -1,0 +1,13 @@
+def calcular_promedio(calificaciones):
+    promedio=sum(calificaciones)/len(calificaciones)
+    return promedio
+
+c1=float(input("Ingresa la calificacion 1: "))
+c2=float(input("Ingresa la calificacion 2: "))
+c3=float(input("Ingresa la calificacion 3: "))
+c4=float(input("Ingresa la calificacion 4: "))
+
+lista_notas=[c1,c2,c3,c4]
+
+resultado=calcular_promedio(lista_notas)
+print(resultado)
